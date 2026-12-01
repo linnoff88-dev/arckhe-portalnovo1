@@ -1,16 +1,5 @@
-﻿# portalnovo1
+[![arckhe-portalnovo1 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-portalnovo1/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# portalnovo1
 
 Repositorio inicial.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
